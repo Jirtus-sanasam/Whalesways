@@ -15,6 +15,7 @@ export interface StockQuote {
   changePercent: number;
   volume: number;
   timestamp: string;
+  currency?: string;
 }
 
 export interface MLPrediction {
@@ -29,4 +30,5 @@ export interface MLPrediction {
     rsi: number;
     macd: number;
   };
+  currency?: string;
 }

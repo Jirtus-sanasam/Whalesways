@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+// Ignore TS warning about side-effect CSS import
+// @ts-ignore
 import "./globals.css";
 
 const geistSans = Geist({

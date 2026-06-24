@@ -65,7 +65,7 @@ function linearRegression(data: number[]): { slope: number; intercept: number } 
   return { slope, intercept };
 }
 
-export function analyzeStock(stockData: StockData[]): MLPrediction | null {
+export function analyzeStock(stockData: StockData[], currency?: string): MLPrediction | null {
   if (stockData.length < 30) return null;
   
   const closePrices = stockData.map(d => d.close);
@@ -128,5 +128,6 @@ export function analyzeStock(stockData: StockData[]): MLPrediction | null {
       rsi: parseFloat(rsi.toFixed(2)),
       macd: parseFloat(macd.toFixed(4)),
     },
+    currency: currency || 'USD',  // ADD THIS LINE
   };
 }
